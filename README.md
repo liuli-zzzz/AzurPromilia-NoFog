@@ -1,4 +1,4 @@
-<!-- AP_ANTI_CENSOR_LATEST:1.1 -->
+<!-- AP_ANTI_CENSOR_LATEST:1.2 -->
 
 <p align="center">
   <img src="assets/app_icon.png" alt="蓝色星原全区服反和谐助手" width="120"/>
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.1"><img src="https://img.shields.io/badge/release-v1.1-4F5FE8?style=flat-square" alt="Release v1.1"/></a>
+  <a href="https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.2"><img src="https://img.shields.io/badge/release-v1.2-4F5FE8?style=flat-square" alt="Release v1.2"/></a>
   <a href="https://b23.tv/JMXgZvv"><img src="https://img.shields.io/badge/Bilibili-1%E5%88%86%E9%92%9F%E5%AE%9E%E6%9C%BA%E6%BC%94%E7%A4%BA-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="B站演示视频"/></a>
   <img src="https://img.shields.io/badge/server-日服%20JP%20%7C%20国服%20CN%20%7C%20台服%20TW-38BDF8?style=flat-square" alt="JP CN TW"/>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-64748B?style=flat-square" alt="Windows x64"/>
@@ -46,7 +46,7 @@
 
 ## 简介
 
-**蓝色星原全区服反和谐助手（v1.1）** 是面向《蓝色星原：旅谣》**日服（`AZUPRO_JP`）**、**国服（`AzurPromilia`）** 与 **台服（`AzurPromilia_TC`）** 打造的全新图形界面工具，全面取代旧版命令行黑框脚本：
+**蓝色星原全区服反和谐助手（v1.2）** 是面向《蓝色星原：旅谣》**日服（`AZUPRO_JP`）**、**国服（`AzurPromilia`）** 与 **台服（`AzurPromilia_TC`）** 打造的全新图形界面工具，全面取代旧版命令行黑框脚本：
 
 - **全区服三合一，底层严格隔离**：一套助手同时管理日服、国服与台服客户端；首次启动自选区服并自动记住选择，国/台服自动识别内部特征防止串服或混装误改，路径与原版备份各自独立；
 - **三项核心视觉优化 + 过场图预览**：支持**镜头反虚化**、**左下角常驻 UID 隐藏**、**隐藏过场图恢复**，每一项均可单独开关并随时一键无损还原；悬停过场图右上角「预览」即可查看原图与触发场景；
@@ -76,23 +76,23 @@
 
 ### 1. 下载正式包
 
-前往 **[Releases 页面（gui-v1.1）](https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.1)** 下载最新压缩包：
+前往 **[Releases 页面（gui-v1.2）](https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.2)** 下载最新压缩包：
 
 | 版本 | 适用系统 | 发布包 | 体积 | SHA-256 校验值 |
 | :--- | :--- | :--- | :--- | :--- |
-| **v1.1** | 64 位 Windows 10 / 11 | `蓝色星原全区服反和谐助手-1.1.zip`（底层名 `AzurPromilia-AntiCensor-GUI-1.1.zip`） | `25.96 MB` | `7148e0c444162512a630c551fdbcd9150333f0d7f7346952f29e3460cef87e30` |
+| **v1.2** | 64 位 Windows 10 / 11 | `蓝色星原全区服反和谐助手-1.2.zip`（底层名 `AzurPromilia-AntiCensor-GUI-1.2.zip`） | `27.22 MB` | `b1c9fae6e927465d7d313ffba482b1ba0d53a52de75e4fc7a1dec5b1c9ea3d19` |
 
 > [!IMPORTANT]
 > **解压必看（目录版防踩坑提示）**
 >
-> 为大幅降低杀毒软件误报并提升启动速度，v1.1 采用绿色目录版封装。请将压缩包**完整解压到一个普通文件夹**后运行，**务必保持 `蓝色星原全区服反和谐助手-1.1.exe` 与 `_internal` 文件夹在同一目录下**：
+> 为大幅降低杀毒软件误报并提升启动速度，v1.2 采用绿色目录版封装。请将压缩包**完整解压到一个普通文件夹**后运行，**务必保持 `蓝色星原全区服反和谐助手-1.2.exe` 与 `_internal` 文件夹在同一目录下**：
 > - ❌ 不要直接在压缩软件预览窗口里双击运行；
 > - ❌ 不要把 `.exe` 单独拖到桌面运行（如需桌面快捷入口，请右键 `.exe` →「发送到桌面快捷方式」）。
 
 ### 2. 三步快速上手
 
 1. **完全退出游戏与官方启动器**（记得检查并右键退出任务栏右下角托盘里的后台图标）。
-2. 双击运行解压目录中的 **`蓝色星原全区服反和谐助手-1.1.exe`**，首次使用选择您的区服后，工具将自动定位游戏目录并完成状态体检（若未自动找到，可点击右上「浏览选择」手动定位游戏安装目录）。
+2. 双击运行解压目录中的 **`蓝色星原全区服反和谐助手-1.2.exe`**，首次使用选择您的区服后，工具将自动定位游戏目录并完成状态体检（若未自动找到，可点击右上「浏览选择」手动定位游戏安装目录）。
 3. 确认当前区服（`日服 (JP)` / `国服 (CN)` / `台服 (TW)`），按需点击对应蓝色主按钮即可一键生效；完成后直接关闭助手并启动游戏（或使用「配置跳过启动器快捷方式」直启游戏）。
 
 ---
