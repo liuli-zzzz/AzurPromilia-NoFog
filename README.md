@@ -1,4 +1,4 @@
-<!-- AP_ANTI_CENSOR_LATEST:1.2 -->
+<!-- AP_ANTI_CENSOR_LATEST:1.2.1 -->
 
 <p align="center">
   <img src="assets/app_icon.png" alt="蓝色星原全区服反和谐助手" width="120"/>
@@ -76,11 +76,11 @@
 
 ### 1. 下载正式包
 
-前往 **[Releases 页面（gui-v1.2）](https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.2)** 下载最新压缩包：
+前往 **[Releases 页面（gui-v1.2）](https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.2.1)** 下载最新压缩包：
 
 | 版本 | 适用系统 | 发布包 | 体积 | SHA-256 校验值 |
 | :--- | :--- | :--- | :--- | :--- |
-| **v1.2** | 64 位 Windows 10 / 11 | `蓝色星原全区服反和谐助手-1.2.zip`（底层名 `AzurPromilia-AntiCensor-GUI-1.2.zip`） | `27.22 MB` | `b1c9fae6e927465d7d313ffba482b1ba0d53a52de75e4fc7a1dec5b1c9ea3d19` |
+| **v1.2** | 64 位 Windows 10 / 11 | `蓝色星原全区服反和谐助手-1.2.1.zip`（底层名 `AzurPromilia-AntiCensor-GUI-1.2.1.zip`） | `27.22 MB` | `b1c9fae6e927465d7d313ffba482b1ba0d53a52de75e4fc7a1dec5b1c9ea3d19` |
 
 > [!IMPORTANT]
 > **解压必看（目录版防踩坑提示）**
