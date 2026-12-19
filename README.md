@@ -1,4 +1,4 @@
-<!-- AP_ANTI_CENSOR_LATEST:1.2.2 -->
+<!-- AP_ANTI_CENSOR_LATEST:1.2.3 -->
 
 <p align="center">
   <img src="assets/app_icon.png" alt="蓝色星原全区服反和谐助手" width="120"/>
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.2.2"><img src="https://img.shields.io/badge/release-v1.2.2-4F5FE8?style=flat-square" alt="Release v1.2.2"/></a>
+  <a href="https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.2.3"><img src="https://img.shields.io/badge/release-v1.2.3-4F5FE8?style=flat-square" alt="Release v1.2.3"/></a>
   <a href="https://b23.tv/JMXgZvv"><img src="https://img.shields.io/badge/Bilibili-1%E5%88%86%E9%92%9F%E5%AE%9E%E6%9C%BA%E6%BC%94%E7%A4%BA-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="B站演示视频"/></a>
   <img src="https://img.shields.io/badge/server-日服%20JP%20%7C%20国服%20CN%20%7C%20台服%20TW-38BDF8?style=flat-square" alt="JP CN TW"/>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-64748B?style=flat-square" alt="Windows x64"/>
@@ -46,7 +46,7 @@
 
 ## 简介
 
-**蓝色星原全区服反和谐助手（v1.2.2）** 是面向《蓝色星原：旅谣》**日服（`AZUPRO_JP`）**、**国服（`AzurPromilia`）** 与 **台服（`AzurPromilia_TC`）** 打造的全新图形界面工具，全面取代旧版命令行黑框脚本：
+**蓝色星原全区服反和谐助手（v1.2.3）** 是面向《蓝色星原：旅谣》**日服（`AZUPRO_JP`）**、**国服（`AzurPromilia`）** 与 **台服（`AzurPromilia_TC`）** 打造的全新图形界面工具，全面取代旧版命令行黑框脚本：
 
 - **全区服三合一，底层严格隔离**：一套助手同时管理日服、国服与台服客户端；首次启动自选区服并自动记住选择，国/台服自动识别内部特征防止串服或混装误改，路径与原版备份各自独立；
 - **反虚化、隐藏 UID 和恢复过场图**均可独立操作。打开过场图预览即可查看原图与触发场景。
@@ -74,25 +74,27 @@
 
 ## 下载与使用
 
+**v1.2.3 更新**　遇到过场图校验异常时，如果反虚化和 UID 状态明确且通过安全检查，助手只暂停过场图操作。日服玩家可点「查看诊断」了解处理步骤，或查看下方常见问题第 6 条。
+
 ### 1. 下载正式包
 
-前往 **[GitHub Releases（gui-v1.2.2）](https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.2.2)** 下载，或使用 [Cloudflare R2 下载同一压缩包](https://dl.taisi.gripe/gui-v1.2.2/AzurPromilia-AntiCensor-GUI-1.2.2.zip)。
+前往 **[GitHub Releases（gui-v1.2.3）](https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.2.3)** 下载，或使用 [Cloudflare R2 下载同一压缩包](https://dl.taisi.gripe/gui-v1.2.3/AzurPromilia-AntiCensor-GUI-1.2.3.zip)。
 
 | 版本 | 适用系统 | 发布包 | 体积 | SHA-256 校验值 |
 | :--- | :--- | :--- | :--- | :--- |
-| **v1.2.2** | 64 位 Windows 10 / 11 | `蓝色星原全区服反和谐助手-1.2.2.zip`（英文文件名 `AzurPromilia-AntiCensor-GUI-1.2.2.zip`） | 30,163,850 字节（28.77 MiB） | `5254f80cdae865ca1b1ab3e21c7aa9463860fb37f3bd5bfeb49644708afea9d1` |
+| **v1.2.3** | 64 位 Windows 10 / 11 | `蓝色星原全区服反和谐助手-1.2.3.zip`（英文文件名 `AzurPromilia-AntiCensor-GUI-1.2.3.zip`） | 29,299,576 字节（27.94 MiB） | `3463bd9536cc126ed1ddb3fc85671528d0e63ea2a57b051cf621138f5fac6fdb` |
 
 > [!IMPORTANT]
 > **解压必看（目录版防踩坑提示）**
 >
-> 为大幅降低杀毒软件误报并提升启动速度，v1.2.2 采用绿色目录版封装。请将压缩包**完整解压到一个普通文件夹**后运行，**务必保持 `蓝色星原全区服反和谐助手-1.2.2.exe` 与 `_internal` 文件夹在同一目录下**：
+> 为大幅降低杀毒软件误报并提升启动速度，v1.2.3 采用绿色目录版封装。请将压缩包**完整解压到一个新的空文件夹**后运行，**务必保持 `蓝色星原全区服反和谐助手-1.2.3.exe` 与 `_internal` 文件夹在同一目录下**：
 > - ❌ 不要直接在压缩软件预览窗口里双击运行；
 > - ❌ 不要把 `.exe` 单独拖到桌面运行（如需桌面快捷入口，请右键 `.exe` →「发送到桌面快捷方式」）。
 
 ### 2. 三步快速上手
 
 1. **完全退出游戏与官方启动器**（记得检查并右键退出任务栏右下角托盘里的后台图标）。
-2. 双击运行解压目录中的 **`蓝色星原全区服反和谐助手-1.2.2.exe`**。选择区服后，助手会自动定位游戏目录并检查当前状态。找不到时请点「选择目录」。
+2. 双击运行解压目录中的 **`蓝色星原全区服反和谐助手-1.2.3.exe`**。选择区服后，助手会自动定位游戏目录并检查当前状态。找不到时请点「选择目录」。
 3. 确认区服和安装路径，选择需要的功能。等底部提示完成后再启动游戏。
 
 ---
@@ -101,7 +103,7 @@
 
 本助手在游戏退出后处理本地资源文件。使用前请了解下列操作范围和风险。
 
-| 对比维度 | 传统外挂 / 图形 Mod（如 DLL 注入 / 3DMigoto） | 本反和谐助手 v1.2.2 |
+| 对比维度 | 传统外挂 / 图形 Mod（如 DLL 注入 / 3DMigoto） | 本反和谐助手 v1.2.3 |
 | :--- | :--- | :--- |
 | **内存读写 / DLL 注入** | 直接挂钩游戏进程，极易触发反作弊检测 | **零内存注入 · 零 Hook**，不读不写游戏运行内存 |
 | **显卡渲染管线** | 依赖 `d3d11.dll` 等代理劫持，常驻后台运行 | **零渲染劫持 · 零后台常驻**，应用完即关闭退出 |
@@ -117,7 +119,7 @@
 
 如果你之前使用过本仓库的 `v2.0.x` 命令行脚本，可以参考下表。
 
-| 项目 | 旧版 `v2.0.x` 命令行脚本 | 全新全区服 GUI 助手 `v1.2.2` |
+| 项目 | 旧版 `v2.0.x` 命令行脚本 | 全新全区服 GUI 助手 `v1.2.3` |
 | :--- | :--- | :--- |
 | **区服包形态** | 日服、国服分包下载，容易下错混用 | **日 / 国 / 台三服合一**，首次自选并记忆，底层严格隔离 |
 | **交互界面** | 黑框命令行手动输数字 `1/2/3/4` | **全新星海蓝紫圆角 GUI**，状态一眼看清 |
@@ -157,7 +159,7 @@
 <details>
 <summary><b>4. 从旧版升级要注意什么？</b></summary>
 
-- 请先关闭旧助手。手动升级时建议将新包解压到独立的 `蓝色星原全区服反和谐助手-1.2.2` 文件夹。使用 1.1、1.2 或 1.2.1 的玩家可按提示继承设置。
+- 请先关闭旧助手。手动升级时建议将新包解压到独立的 `蓝色星原全区服反和谐助手-1.2.3` 文件夹。使用 1.1、1.2、1.2.1 或 1.2.2 的玩家可按提示继承设置。
 - 如果没找到旧版，关闭助手后可将旧目录的 `安装路径.json` 复制到新目录。请保留游戏目录中的原版备份文件夹（日服 `.nofog-auto-jp-backup`、国服 `.nofog-auto-cn-backup`、台服 `.nofog-auto-tw-backup`）。
 
 </details>
@@ -166,6 +168,15 @@
 <summary><b>5. 为什么解压后除了 .exe 还有一个 _internal 文件夹？能删吗？</b></summary>
 
 **不能删除，也不能分离。** `_internal` 包含程序运行所需的本地依赖库，采用此目录结构可以显著降低杀软对单文件自解压壳的误报并加快启动速度。如需在桌面放快捷方式，请右键 `.exe` 创建快捷方式即可。
+
+</details>
+
+<details>
+<summary><b>6. 日服提示 AP-VER-05，如何恢复过场图功能？</b></summary>
+
+1. **装过汉化**时，完全退出游戏和启动器，在汉化工具点「只读检查」。想保留中文，按检查结果点「重新应用汉化」或先核对「智能修复」方案再确认。想恢复日文才选「还原」。如果提示记录或备份异常，请保留现场，按工具提示处理。
+2. **未装汉化或工具提示检查热更**时，启动日服游戏，等更新完成。看到蓝色水晶和「开始旅程」后先别进入世界。点右侧从上往下第 2 个图标（铃铛上方交叉的扳手和锤子），按提示完成「资源检查」。启动器的「修复游戏」无法处理这类热更资源。
+3. 完成相应操作后，退出游戏和启动器，回助手点「检查」。仍有异常时请用「复制报错信息」反馈，不要手动删除游戏文件、记录或备份。
 
 </details>
 
@@ -181,5 +192,5 @@
 ---
 
 <p align="center">
-  <sub>Made with ❤️ by <b>taisiringo</b> · 蓝色星原全区服反和谐助手 v1.2.2（免费分享，严禁倒卖）</sub>
+  <sub>Made with ❤️ by <b>taisiringo</b> · 蓝色星原全区服反和谐助手 v1.2.3（免费分享，严禁倒卖）</sub>
 </p>
