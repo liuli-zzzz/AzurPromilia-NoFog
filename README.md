@@ -1,15 +1,28 @@
 <!-- AP_ANTI_CENSOR_LATEST:1.2.3 -->
 
 <p align="center">
-  <img src="assets/app_icon.png" width="96" alt="蓝色星原全区服反和谐助手图标">
+  <img src="assets/app_icon.png" width="76" alt="蓝色星原全区服反和谐助手图标">
 </p>
 
 <h1 align="center">蓝色星原全区服反和谐助手</h1>
 
 <p align="center">
-  <strong>拉近镜头，角色不再淡出。拍照时，单独隐藏左下角 UID。</strong><br>
+  <strong>游戏外修改 · 无需注入 · 三项功能独立还原</strong><br>
   《蓝色星原：旅谣》日服 · 国服 · 台服　｜　Windows 10 / 11 64 位　｜　免费 · 免安装
 </p>
+
+## 安全声明
+
+**先退出游戏，改好就能关掉助手。** 助手只在游戏关闭后修改本地资源，不向游戏进程注入 DLL，不读写游戏运行内存，也不接管显卡渲染。下次玩游戏时，无需让助手在后台运行。
+
+| 工具类型 | 怎样生效 | 需要注意的风险 |
+| --- | --- | --- |
+| **本助手** | 在游戏启动前修改镜头、过场图或 UID 显示相关的资源，写入前先核对文件并备份 | 避免了向游戏进程加载第三方代码带来的冲突。游戏更新仍可能覆盖改动，文件校验也可能发现差异。 |
+| 注入式画面 Mod | 游戏运行时加载额外代码，改变渲染或后处理效果 | 游戏或驱动更新后可能出现画面异常、崩溃，也可能与反作弊机制冲突。 |
+| 读写内存型外挂 | 游戏运行时读取内部数据或改写游戏状态以获取优势 | 可能破坏公平性、触发反作弊处置，导致账号受限。 |
+
+> [!WARNING]
+> **修改客户端文件仍有账号风险。** 以上对比只说明技术差异，无法保证免受处罚。请先核对所在区服的规则。以日服为例，[使用条款第 11 条第 17 项](https://home.azurpromilia.jp/terms/user)禁止擅自改动服务。
 
 <p align="center">
   <a href="https://dl.taisi.gripe/gui-v1.2.3/AzurPromilia-AntiCensor-GUI-1.2.3.zip"><strong>下载 v1.2.3（27.94 MiB）</strong></a>
@@ -24,11 +37,19 @@
 
 ## 简介
 
-选好区服，助手会自动查找游戏目录，分别显示反虚化、过场图和 UID 的状态。**三项功能可以分别开启、单独还原。** 比如拍完照想重新显示 UID，关掉对应开关就行，镜头设置照旧。
+拉近镜头时想让角色保持可见，打开**反虚化**就够了。拍照前可以单独隐藏左下角 UID，拍完再恢复显示，镜头设置不变。想看隐藏插画，也能先预览再决定是否开启。
 
-助手在游戏退出后修改本地资源，写入前先检查并备份。**不向游戏进程注入代码，不读写游戏运行内存**，操作完成后就能关闭助手，无需后台常驻。
+| 01　选择区服 | 02　角色反虚化 |
+| :---: | :---: |
+| [![选服页显示日服、国服和台服三个独立入口](https://raw.githubusercontent.com/taisiringo/AzurPromilia-NoFog/595cd4cb20ef01117b103087095f95b7c0573377/v1.2.3/servers.png)](https://raw.githubusercontent.com/taisiringo/AzurPromilia-NoFog/595cd4cb20ef01117b103087095f95b7c0573377/v1.2.3/servers.png) | [![反虚化已开启，右侧可恢复原版效果](https://raw.githubusercontent.com/taisiringo/AzurPromilia-NoFog/595cd4cb20ef01117b103087095f95b7c0573377/v1.2.3/camera.png)](https://raw.githubusercontent.com/taisiringo/AzurPromilia-NoFog/595cd4cb20ef01117b103087095f95b7c0573377/v1.2.3/camera.png) |
+| 一套助手切换三服，分别记住游戏目录 | 查看当前状态，随时恢复原版效果 |
+| **03　恢复过场图** | **04　隐藏 UID** |
+| [![过场图页面显示大图预览、随机出现条件与隐藏过场图按钮](https://raw.githubusercontent.com/taisiringo/AzurPromilia-NoFog/595cd4cb20ef01117b103087095f95b7c0573377/v1.2.3/gallery.png)](https://raw.githubusercontent.com/taisiringo/AzurPromilia-NoFog/595cd4cb20ef01117b103087095f95b7c0573377/v1.2.3/gallery.png) | [![隐藏左下角 UID 的独立开关处于已隐藏状态](https://raw.githubusercontent.com/taisiringo/AzurPromilia-NoFog/595cd4cb20ef01117b103087095f95b7c0573377/v1.2.3/uid.png)](https://raw.githubusercontent.com/taisiringo/AzurPromilia-NoFog/595cd4cb20ef01117b103087095f95b7c0573377/v1.2.3/uid.png) |
+| 预览插画，查看哪些加载场景会出现 | 只切换左下角 UID，不影响反虚化 |
 
-[首次使用](#下载与使用) · [功能与还原](#核心功能) · [安全与备份](#安全声明) · [热更后怎么办](#常见问题) · [反馈问题](#交流与反馈)
+*点击图片查看原图。截图来自 v1.2.3 实际界面，目录与开关状态使用演示数据。*
+
+[首次使用](#下载与使用) · [功能与还原](#核心功能) · [备份与校验](#备份与校验) · [热更后怎么办](#常见问题) · [反馈问题](#交流与反馈)
 
 ## 下载与使用
 
@@ -70,7 +91,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\AzurPromilia-AntiCensor-GUI-1.2.3
 
 **v1.2.3 改进了过场图异常时的处理。** 如果只有过场图配置与热更清单不一致，且其他检查通过，助手只暂停过场图操作。你仍可使用反虚化和 UID 开关，点「查看诊断」就能看到处理步骤。
 
-## 安全声明
+## 备份与校验
 
 | 操作阶段 | 助手会检查什么 |
 | --- | --- |
@@ -80,8 +101,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\AzurPromilia-AntiCensor-GUI-1.2.3
 | 还原时 | 优先核对本地备份。日服缺少匹配的镜头原件时，可从游戏官方服务器下载并校验对应热更文件。国服、台服使用本地恢复。 |
 | 助手自身更新 | 先验证更新清单的数字签名，再核对下载包的大小和 SHA-256。校验不通过就停止自动替换。 |
 
-> [!WARNING]
-> 修改游戏本地资源仍有风险，助手无法保证账号不受影响。请自行评估后使用，并保留游戏目录里的备份。**离线恢复可以还原默认虚化效果，文件内容可能与官方原件不同。**
+**请保留游戏目录里的备份。** 离线恢复可以还原默认虚化效果，文件内容可能与官方原件不同。
 
 ## 常见问题
 
